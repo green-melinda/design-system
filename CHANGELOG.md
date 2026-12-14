@@ -5,6 +5,16 @@ Format: `## v[version] · [month year]` followed by a brief list. Versions follo
 
 ---
 
+## v1.1.0 · December 2026
+
+### Added
+- **Table:** three styles (lines, striped, grid) and two densities (40px and 32px rows)
+- Pinned columns stay in view while a wide table scrolls sideways
+- The `caption` prop shows above the scroll area and keeps a real caption for screen readers
+- Headers use the theme's label style, so they're uppercase in Civic Ink and sentence case in Neutral
+
+---
+
 ## v1.0.0 · November 2026
 
 First release under the Tensegrity name. Tensegrity started from Civic Ink v1.7 in `working-with-me`, which stays archived at that version. Civic Ink lives on here as a theme.

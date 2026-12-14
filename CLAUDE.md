@@ -1,6 +1,6 @@
-# Design system
+# Tensegrity
 
-A themeable component library for Melinda's personal projects. shadcn/ui components on React, Tailwind 4, and Storybook 10. Each project gets its own theme file. Components never change per project.
+Tensegrity is Melinda's design system: a themeable component library for Melinda's personal projects. shadcn/ui components on React, Tailwind 4, and Storybook 10. Each project gets its own theme file. Components never change per project.
 
 ## Where things live
 
